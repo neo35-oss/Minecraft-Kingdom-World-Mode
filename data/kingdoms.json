@@ -1,0 +1,28 @@
+{
+	"kingdoms": {
+		"kemal": {
+			"name": "kemal",
+			"king": "KIYmaLIKaRpUZ",
+			"members": [
+				"KIYmaLIKaRpUZ"
+			],
+			"resources": {
+				"gold": 1000,
+				"food": 0,
+				"wood": 0,
+				"stone": 0
+			},
+			"level": 1
+		}
+	},
+	"players": {
+		"Einborg": {
+			"kingdom": "",
+			"role": ""
+		},
+		"KIYmaLIKaRpUZ": {
+			"kingdom": "kemal",
+			"role": "king"
+		}
+	}
+}
